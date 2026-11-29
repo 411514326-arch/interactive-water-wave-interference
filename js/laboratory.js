@@ -12,6 +12,14 @@ class PhysicsLaboratory {
         this.records = [];
         this.recordCounter = 1;
 
+        // Populate realistic initial demonstration trials
+        this.records = [
+            { id: 1, label: 'Central Axis Antinode', x: 0.0, y: 2.0, r1: 2.50, r2: 2.50, deltaR: 0.00, wavelength: 2.0, deltaROverLambda: 0.0, phaseDiffDeg: 0.0, amplitude: 2.00, interferenceType: 'Constructive (Antinodal Line m = 0)', timestamp: '12:00:15' },
+            { id: 2, label: 'First Destructive Nodal Line', x: 0.88, y: 1.82, r1: 2.98, r2: 1.98, deltaR: 1.00, wavelength: 2.0, deltaROverLambda: 0.5, phaseDiffDeg: 180.0, amplitude: 0.02, interferenceType: 'Destructive (Nodal Line m = 0)', timestamp: '12:01:42' },
+            { id: 3, label: 'First Order Antinode', x: 1.85, y: 2.45, r1: 4.15, r2: 2.15, deltaR: 2.00, wavelength: 2.0, deltaROverLambda: 1.0, phaseDiffDeg: 0.0, amplitude: 1.98, interferenceType: 'Constructive (Antinodal Line m = 1)', timestamp: '12:03:10' }
+        ];
+        this.recordCounter = 4;
+
         this.experiments = [
             {
                 id: 'exp1',

@@ -24,6 +24,7 @@ class SimulationApp {
         this.oscilloscope = new WaveOscilloscope(this.oscilloscopeCanvas, this.physics, this.renderer2d);
         this.laboratory = new PhysicsLaboratory('labTableBody', this.physics, this.probe);
         this.education = new EducationModule('educationContainer', this.physics);
+        this.promptsModule = new PromptsModule('promptsContainer');
         this.audio = new WaveAudio(this.physics, this.renderer2d);
 
         // Animation loop state
@@ -36,6 +37,7 @@ class SimulationApp {
         // Initialize UI bindings
         this.initUI();
         this.syncControlsFromPhysics();
+        this.laboratory.renderTable();
 
         // Listen for physics changes
         this.physics.onChange(() => {
